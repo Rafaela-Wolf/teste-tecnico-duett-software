@@ -1,0 +1,14 @@
+@host = http://localhost:5000
+
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@duett.com",
+  "password": "Admin123!"
+}
+
+###
+
+GET {{host}}/api/home
+Authorization: Bearer COLE_O_TOKEN_AQUI
